@@ -5,8 +5,8 @@
 # Team Members
 
 <ul>
-<li><a href="https://github.com/proloy51">1907051</a></li>
-<li><a href="https://github.com/Topu646">1907052</a></li>
+<li><a href="https://github.com/proloy51">1907051 Proloy Karmakar</a></li>
+<li><a href="https://github.com/Topu646">1907052 Md. Sakib Hasan</a></li>
 </ul>
 
 # Important Links

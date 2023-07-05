@@ -19,7 +19,7 @@
 <li><a href="https://github.com/Topu646/Cardiac_Recorder/wiki/User-Interface-MockUp">User Interface MockUp</a></li>
 <li><a href="https://github.com/Topu646/Cardiac_Recorder/wiki/UML-class-diagram">UML class diagram</a></li>
 <li><a href="https://topu646.github.io/Cardiac_Recorder/">Javadoc</a></li>
+<li><a href="https://www.youtube.com/watch?v=CufMDwDV1JQ">App Demonstration Video</a></li>
 </ul>
 
 
-https://www.youtube.com/watch?v=nkEUy_9r7pQ

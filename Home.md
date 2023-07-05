@@ -1,3 +1,3 @@
-<b>Welcome to the Cardiac_Recorder wiki!</b>
+## <b>Welcome to the Cardiac_Recorder wiki!</b>
 
 ***

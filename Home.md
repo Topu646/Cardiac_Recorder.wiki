@@ -5,7 +5,7 @@
 # Team Members
 
 <ul>
-<li><a href="https://github.com/Topu646/Cardiac_Recorder/wiki/Work-Distribution">Work Distribution</a></li>
+<li><a href="https://github.com/proloy51">1907051</a></li>
 <li><a href="https://github.com/Topu646">1907052</a></li>
 </ul>
 

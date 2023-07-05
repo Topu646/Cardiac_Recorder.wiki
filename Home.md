@@ -13,6 +13,7 @@
 
 <ul>
 <li><a href="https://github.com/users/Topu646/projects/1">Project Backlog</a></li>
+<li><a href="https://github.com/Topu646/Cardiac_Recorder/wiki/Story-Board-Sequences">Story Board Sequences</a></li>
 
 <li><a href="https://github.com/Topu646/Cardiac_Recorder/wiki/Work-Distribution">Work Distribution</a></li>
 <li><a href="https://github.com/Topu646/Cardiac_Recorder/wiki/User-Interface-MockUp">User Interface MockUp</a></li>

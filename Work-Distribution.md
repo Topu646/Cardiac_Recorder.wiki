@@ -11,3 +11,17 @@
 <li>Create UML class diagram</li>
 <li>Worked on wiki pages</li>
 </ul>
+
+
+# Sakib Hasan (1907052)
+
+<ul>
+<li>Design Login page</li>
+<li>Design Signup page</li>
+<li>Worked on deleting and editing saved record</li>
+<li>Unit Testing</li>
+<li>Create Javadoc</li>
+<li>Create REAEME.md file</li>
+<li>Create User Interface Mockup</li>
+<li>Worked on wiki pages</li>
+</ul>

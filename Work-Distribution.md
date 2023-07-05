@@ -23,5 +23,6 @@
 <li>Created Javadoc</li>
 <li>Created REAEME.md file</li>
 <li>Created User Interface Mockup</li>
+<li>Story Board Sequence</li>
 <li>Worked on wiki pages</li>
 </ul>

@@ -20,8 +20,8 @@
 <li>Design Signup page</li>
 <li>Worked on deleting and editing saved record</li>
 <li>Unit Testing</li>
-<li>Create Javadoc</li>
-<li>Create REAEME.md file</li>
-<li>Create User Interface Mockup</li>
+<li>Created Javadoc</li>
+<li>Created REAEME.md file</li>
+<li>Created User Interface Mockup</li>
 <li>Worked on wiki pages</li>
 </ul>

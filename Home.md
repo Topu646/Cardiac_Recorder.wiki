@@ -1,7 +1,7 @@
 # Project Overview
 
-<b>
-CardiacRecorder is a cutting-edge mobile application designed to assist users in monitoring their blood pressure and heart rate on a daily basis. By utilizing advanced technology, this app enables individuals to easily track and record their vital signs accurately and conveniently. With built-in features that prevent erroneous data input, CardiacRecorder ensures that users maintain the integrity of their health information. This user-friendly application is a valuable tool for anyone seeking to manage their cardiovascular health effectively.</b>
+<p>
+CardiacRecorder is a cutting-edge mobile application designed to assist users in monitoring their blood pressure and heart rate on a daily basis. By utilizing advanced technology, this app enables individuals to easily track and record their vital signs accurately and conveniently. With built-in features that prevent erroneous data input, CardiacRecorder ensures that users maintain the integrity of their health information.</p>
 
 ***
 

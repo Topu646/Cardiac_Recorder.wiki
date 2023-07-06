@@ -7,16 +7,11 @@ CardiacRecorder is a cutting-edge mobile application designed to assist users in
 
 # Team Members
 
-<ul>
-<li><a href="https://github.com/proloy51">1907051 Proloy Karmakar</a></li>
-<li><a href="https://github.com/Topu646">1907052 Md. Sakib Hasan</a></li>
-</ul>
-
-|<img src="https://github.com/Topu646/Cardiac_Recorder/assets/59960305/e789302c-f430-4034-855e-05e9dcffa48b" width=400px></img>|<img src="https://github.com/Topu646/Cardiac_Recorder/assets/59960305/e789302c-f430-4034-855e-05e9dcffa48b" width=400px></img>|
+|<img src="https://github.com/Topu646/Cardiac_Recorder/assets/59960305/e789302c-f430-4034-855e-05e9dcffa48b" width=300px></img>|<img src="https://github.com/Topu646/Cardiac_Recorder/assets/59960305/964b1a9a-eeac-4cfb-b468-f6a639bf8267" width=300px></img>|
 | ----- | ------ |
 | Proloy Karmakar | Md. Sakib Hasan |
 | Roll : 1907051 | Roll : 1907052 |
-| Github Profile:  | Github Profile: |
+| Github Profile: <a href="https://github.com/proloy51">Proloy Karmakar </a> | Github Profile: <a href="https://github.com/Topu646"> Md. Sakib Hasan </a> |
 # Important Links
 
 <ul>
